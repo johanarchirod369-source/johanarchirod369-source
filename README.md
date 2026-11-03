@@ -139,3 +139,21 @@ Estoy en etapa de formación: he desarrollado proyectos de clase y personales qu
   <sub>¿Te sirvió esta plantilla? Dale una ⭐ y compártela con tus compañeros del SENA.</sub>
 </p>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Mi segundo cambio
+
+Este es mi segundo Pull Request
+para aprender a contribuir en GitHub.
+
